@@ -5,10 +5,18 @@
 # alciumion/new-api:latest
 # ghcr.io/alexsjones/llmfit
 # ghcr.io/gethomepage/homepage:latest
-unsloth/unsloth
+# unsloth/unsloth
 # ubuntu:24.04
 # alexgshaw/crack-7z-hash:20251031
 # python:3.14-slim
 # calciumion/new-api:latest
 # vllm/vllm-openai:deepseekv41-flash-0909
 # samanhappy/mcphub
+
+lobehub/lobehub:latest       
+paradedb/paradedb:latest-pg17  
+redis:7-alpine
+rustfs/rustfs:latest         
+rustfs/rc:latest           
+searxng/searxng:latest        
+ghcr.io/lobehub/lobehub-gateway
