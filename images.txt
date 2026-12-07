@@ -13,10 +13,4 @@
 # vllm/vllm-openai:deepseekv41-flash-0909
 # samanhappy/mcphub
 
-lobehub/lobehub:latest       
-paradedb/paradedb:latest-pg17  
-redis:7-alpine
-rustfs/rustfs:latest         
-rustfs/rc:latest           
-searxng/searxng:latest        
-ghcr.io/lobehub/lobehub-gateway
+vllm/vllm-openai:qwen4
